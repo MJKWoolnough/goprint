@@ -1,5 +1,5 @@
 // Package goprint allows for the printing of Go Values in Go Code.
-package goprint // import "vimagination.zapto.org/goprint"
+package goprint
 
 import (
 	"fmt"
